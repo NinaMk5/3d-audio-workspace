@@ -16,7 +16,7 @@ export default function Speaker({ id, position = [0, 0, 0] }) {
       }}
     >
       <boxGeometry args={[0.4, 0.8, 0.4]} />
-      <meshStandardMaterial color={isSelected ? "orange" : "#444"} />
+      <meshStandardMaterial color={isSelected ? "orange" : "purple"} />
     </mesh>
   );
 }
